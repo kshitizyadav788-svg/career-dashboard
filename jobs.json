@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-28T23:17:59+00:00",
+ "updated": "2026-11-29T05:24:49+00:00",
  "source": "live",
- "count": 66,
+ "count": 67,
  "jobs": [
   {
    "id": "AZ_5981771471",
@@ -109,6 +109,20 @@
    "loc": "Gurgaon, Haryana",
    "url": "https://www.adzuna.in/details/5963455773?utm_medium=api&utm_source=3193978c",
    "posted": "2026-11-12",
+   "fit": 84,
+   "comp": 62,
+   "growth": 70,
+   "prob": 70,
+   "why": "Adzuna (India)"
+  },
+  {
+   "id": "AZ_5982300389",
+   "src": "Adzuna",
+   "title": "Technical Product Manager",
+   "co": "Seven N Half Private Limited",
+   "loc": "Gurgaon, Haryana",
+   "url": "https://www.adzuna.in/details/5982300389?utm_medium=api&utm_source=3193978c",
+   "posted": "2026-11-29",
    "fit": 84,
    "comp": 62,
    "growth": 70,
@@ -494,6 +508,20 @@
    "why": "Adzuna (India)"
   },
   {
+   "id": "AZ_5977808118",
+   "src": "Adzuna",
+   "title": "Manager - Sourcing & Merchandising",
+   "co": "thimblerr",
+   "loc": "Gurgaon, Haryana",
+   "url": "https://www.adzuna.in/details/5977808118?utm_medium=api&utm_source=3193978c",
+   "posted": "2026-11-25",
+   "fit": 80,
+   "comp": 59,
+   "growth": 70,
+   "prob": 70,
+   "why": "Adzuna (India)"
+  },
+  {
    "id": "AZ_5977317823",
    "src": "Adzuna",
    "title": "Regulatory Affairs Specialist",
@@ -622,6 +650,20 @@
    "why": "Adzuna (India)"
   },
   {
+   "id": "AZ_5982295815",
+   "src": "Adzuna",
+   "title": "Product Manager",
+   "co": "Nine Hertz India Pvt Ltd",
+   "loc": "Jaipur, Rajasthan",
+   "url": "https://www.adzuna.in/details/5982295815?utm_medium=api&utm_source=3193978c",
+   "posted": "2026-11-29",
+   "fit": 76,
+   "comp": 65,
+   "growth": 70,
+   "prob": 58,
+   "why": "Adzuna (India)"
+  },
+  {
    "id": "NP14",
    "src": "Naukri",
    "title": "Product Manager",
@@ -680,6 +722,20 @@
    "why": "Adzuna (India)"
   },
   {
+   "id": "AZ_5976573225",
+   "src": "Adzuna",
+   "title": "Senior Data Engineering Manager - T&T",
+   "co": "McCormick & Company",
+   "loc": "Gurgaon, Haryana",
+   "url": "https://www.adzuna.in/details/5976573225?utm_medium=api&utm_source=3193978c",
+   "posted": "2026-11-24",
+   "fit": 76,
+   "comp": 62,
+   "growth": 70,
+   "prob": 58,
+   "why": "Adzuna (India)"
+  },
+  {
    "id": "AZ_5981065051",
    "src": "Adzuna",
    "title": "Group Manager - Operations - Banking Operations - (Payment Operations, Deposit Operations)",
@@ -708,48 +764,6 @@
    "why": "Adzuna (India)"
   },
   {
-   "id": "AZ_5976573225",
-   "src": "Adzuna",
-   "title": "Senior Data Engineering Manager - T&T",
-   "co": "McCormick & Company",
-   "loc": "Gurgaon, Haryana",
-   "url": "https://www.adzuna.in/details/5976573225?utm_medium=api&utm_source=3193978c",
-   "posted": "2026-11-24",
-   "fit": 76,
-   "comp": 62,
-   "growth": 70,
-   "prob": 58,
-   "why": "Adzuna (India)"
-  },
-  {
-   "id": "AZ_5963459510",
-   "src": "Adzuna",
-   "title": "Talent Acquisition Lead",
-   "co": "Best Omnichannel and Multichannel Retail Software Solution",
-   "loc": "Gurgaon, Haryana",
-   "url": "https://www.adzuna.in/details/5963459510?utm_medium=api&utm_source=3193978c",
-   "posted": "2026-11-12",
-   "fit": 76,
-   "comp": 62,
-   "growth": 70,
-   "prob": 58,
-   "why": "Adzuna (India)"
-  },
-  {
-   "id": "AZ_5967989796",
-   "src": "Adzuna",
-   "title": "Business Unit Head – Telecom Solutions",
-   "co": "Lepton software",
-   "loc": "Gurgaon, Haryana",
-   "url": "https://www.adzuna.in/details/5967989796?utm_medium=api&utm_source=3193978c",
-   "posted": "2026-11-16",
-   "fit": 76,
-   "comp": 62,
-   "growth": 70,
-   "prob": 58,
-   "why": "Adzuna (India)"
-  },
-  {
    "id": "AZ_5976301598",
    "src": "Adzuna",
    "title": "Product Managers",
@@ -757,20 +771,6 @@
    "loc": "India",
    "url": "https://www.adzuna.in/details/5976301598?utm_medium=api&utm_source=3193978c",
    "posted": "2026-11-23",
-   "fit": 76,
-   "comp": 62,
-   "growth": 70,
-   "prob": 58,
-   "why": "Adzuna (India)"
-  },
-  {
-   "id": "AZ_5944919581",
-   "src": "Adzuna",
-   "title": "Product Manager",
-   "co": "Avam",
-   "loc": "India",
-   "url": "https://www.adzuna.in/details/5944919581?utm_medium=api&utm_source=3193978c",
-   "posted": "2026-10-29",
    "fit": 76,
    "comp": 62,
    "growth": 70,
@@ -913,6 +913,20 @@
    "posted": "2026-11-13",
    "fit": 76,
    "comp": 62,
+   "growth": 70,
+   "prob": 58,
+   "why": "Adzuna (India)"
+  },
+  {
+   "id": "AZ_5973499316",
+   "src": "Adzuna",
+   "title": "Product Manager",
+   "co": "Zartek Technologies",
+   "loc": "Kochi, Ernakulam",
+   "url": "https://www.adzuna.in/details/5973499316?utm_medium=api&utm_source=3193978c",
+   "posted": "2026-11-21",
+   "fit": 76,
+   "comp": 53,
    "growth": 70,
    "prob": 58,
    "why": "Adzuna (India)"
