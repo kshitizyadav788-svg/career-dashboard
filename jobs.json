@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-05T21:06:42+00:00",
+ "updated": "2026-12-06T02:56:40+00:00",
  "source": "live",
- "count": 85,
+ "count": 95,
  "jobs": [
   {
    "id": "NP18",
@@ -18,7 +18,7 @@
    "why": "Well-funded SaaS rewards/engagement platform, strong comp (₹18-30L) and in-band; would need to relocate to Bangalore."
   },
   {
-   "id": "JS_24154894",
+   "id": "JS_80357933",
    "src": "LinkedIn",
    "title": "Product Manager (Growth and Commons)",
    "co": "MakeMyTrip",
@@ -32,7 +32,7 @@
    "why": "LinkedIn via JSearch"
   },
   {
-   "id": "JS_6439387",
+   "id": "JS_53596450",
    "src": "LinkedIn",
    "title": "Product Manager (B2C)",
    "co": "Fareportal",
@@ -60,7 +60,7 @@
    "why": "Healthtech consumer product with funnel analytics + agentic AI — strong overlap with your growth/AI skill set; relocate to Bangalore."
   },
   {
-   "id": "JS_80214383",
+   "id": "JS_48350160",
    "src": "LinkedIn",
    "title": "Product Manager(Immediate Joiners Preferred",
    "co": "American Express Global Business Travel",
@@ -74,7 +74,21 @@
    "why": "LinkedIn via JSearch"
   },
   {
-   "id": "JS_77864566",
+   "id": "JS_57748733",
+   "src": "BCG Careers - Boston Consulting Group",
+   "title": "Global Product Manager – ES Smart Office",
+   "co": "Boston Consulting Group",
+   "loc": "Gurugram, Haryana",
+   "url": "https://careers.bcg.com/global/en/job/59966/Global-Product-Manager-ES-Smart-Office",
+   "posted": "",
+   "fit": 84,
+   "comp": 68,
+   "growth": 72,
+   "prob": 70,
+   "why": "BCG Careers - Boston Consulting Group via JSearch"
+  },
+  {
+   "id": "JS_86305054",
    "src": "BCG Careers - Boston Consulting Group",
    "title": "Source to Pay Product Manager",
    "co": "Boston Consulting Group",
@@ -88,18 +102,18 @@
    "why": "BCG Careers - Boston Consulting Group via JSearch"
   },
   {
-   "id": "JS_31785307",
-   "src": "BCG Careers - Boston Consulting Group",
-   "title": "Global Product Manager – ES Smart Office",
-   "co": "Boston Consulting Group",
+   "id": "JS_22865293",
+   "src": "Michael Page",
+   "title": "Product Manager - Gurugram",
+   "co": "Michael Page",
    "loc": "Gurugram, Haryana",
-   "url": "https://careers.bcg.com/global/en/job/59966/Global-Product-Manager-ES-Smart-Office",
+   "url": "https://www.michaelpage.co.in/job-detail/product-manager-gurugram/ref/jn-112026-7152289",
    "posted": "",
    "fit": 84,
    "comp": 68,
    "growth": 72,
    "prob": 70,
-   "why": "BCG Careers - Boston Consulting Group via JSearch"
+   "why": "Michael Page via JSearch"
   },
   {
    "id": "NP1",
@@ -116,7 +130,7 @@
    "why": "3-5 Yrs, ₹12-18 LPA · Gurugram · EdTech — in-band and your domain; freshest listing."
   },
   {
-   "id": "JS_90958111",
+   "id": "JS_97304452",
    "src": "LinkedIn",
    "title": "Senior Product Manager- Cart and Checkout",
    "co": "Nykaa",
@@ -130,7 +144,7 @@
    "why": "LinkedIn via JSearch"
   },
   {
-   "id": "JS_67588469",
+   "id": "JS_72340596",
    "src": "Orange Jobs",
    "title": "Lead Product Owner / Product Manager",
    "co": "Orange Business",
@@ -144,21 +158,77 @@
    "why": "Orange Jobs via JSearch"
   },
   {
-   "id": "JS_77388919",
+   "id": "JS_22986497",
    "src": "LinkedIn",
-   "title": "Manager, Product Management – Resiliency Operations (Stand-In & On-Demand Decisioning)",
-   "co": "Mastercard",
-   "loc": "Gurugram, Haryana",
-   "url": "https://in.linkedin.com/jobs/view/manager-product-management-%E2%80%93-resiliency-operations-stand-in-on-demand-decisioning-at-mastercard-4489741958?refId=u4T1rdIWHGsyaS6KUW0K7A%3D%3D&trackingId=jwSoazIEYAx5qgA2077%2FCg%3D%3D",
+   "title": "IN_Product Manager_IT Service co_Pan India",
+   "co": "PwC India",
+   "loc": "Bengaluru, Karnataka",
+   "url": "https://in.linkedin.com/jobs/view/in-product-manager-it-service-co-pan-india-at-pwc-india-4495710219",
    "posted": "",
-   "fit": 80,
+   "fit": 81,
    "comp": 68,
    "growth": 72,
    "prob": 70,
    "why": "LinkedIn via JSearch"
   },
   {
-   "id": "JS_35308388",
+   "id": "JS_42435080",
+   "src": "LinkedIn",
+   "title": "Product Manager, Transaction Automation APAC",
+   "co": "Vontier",
+   "loc": "Bengaluru, Karnataka",
+   "url": "https://in.linkedin.com/jobs/view/product-manager-transaction-automation-apac-at-vontier-4498150158",
+   "posted": "",
+   "fit": 81,
+   "comp": 68,
+   "growth": 72,
+   "prob": 70,
+   "why": "LinkedIn via JSearch"
+  },
+  {
+   "id": "JS_22467042",
+   "src": "Shine",
+   "title": "Group Product Manager  Platform",
+   "co": "Stealth AI Startup",
+   "loc": "Bengaluru, Karnataka",
+   "url": "https://www.shine.com/jobs/group-product-manager-platform/stealth-ai-startup/20179731",
+   "posted": "",
+   "fit": 80,
+   "comp": 68,
+   "growth": 72,
+   "prob": 70,
+   "why": "Shine via JSearch"
+  },
+  {
+   "id": "JS_74469310",
+   "src": "LinkedIn",
+   "title": "Product Manager, IN P3P",
+   "co": "Amazon",
+   "loc": "Bengaluru, Karnataka",
+   "url": "https://in.linkedin.com/jobs/view/product-manager-in-p3p-at-amazon-4477437289",
+   "posted": "",
+   "fit": 81,
+   "comp": 68,
+   "growth": 72,
+   "prob": 70,
+   "why": "LinkedIn via JSearch"
+  },
+  {
+   "id": "JS_37594353",
+   "src": "Cisco Careers",
+   "title": "Engineering Product Manager",
+   "co": "Cisco",
+   "loc": "Bengaluru, Karnataka",
+   "url": "https://careers.cisco.com/global/en/job/CISCISGLOBAL2029723EXTERNALENGLOBAL/Engineering-Product-Manager",
+   "posted": "",
+   "fit": 81,
+   "comp": 68,
+   "growth": 72,
+   "prob": 70,
+   "why": "Cisco Careers via JSearch"
+  },
+  {
+   "id": "JS_82404242",
    "src": "DailyRemote",
    "title": "Sr Technical Product Manager, Platform",
    "co": "Sunwave Health",
@@ -219,22 +289,8 @@
    "title": "PRODUCT MANAGER III",
    "co": "TE Connectivity",
    "loc": "Bangalore, Karnataka",
-   "url": "https://www.adzuna.in/land/ad/5984345092?se=tkikxO_w8RGhyeQxwmvaPQ&utm_medium=api&utm_source=3193978c&v=21C0597B3E075E3312D20D9599D4DE680EA05FCE",
+   "url": "https://www.adzuna.in/land/ad/5984345092?se=BCRcqCDx8RGd66TepZIIPg&utm_medium=api&utm_source=3193978c&v=21C0597B3E075E3312D20D9599D4DE680EA05FCE",
    "posted": "2026-12-01",
-   "fit": 81,
-   "comp": 62,
-   "growth": 70,
-   "prob": 70,
-   "why": "Adzuna (India)"
-  },
-  {
-   "id": "AZ_5981200225",
-   "src": "Adzuna",
-   "title": "Product Manager - Weighing Solutions",
-   "co": "ABB",
-   "loc": "Bangalore, Karnataka",
-   "url": "https://www.adzuna.in/land/ad/5981200225?se=tkikxO_w8RGhyeQxwmvaPQ&utm_medium=api&utm_source=3193978c&v=8AE0FE66A408E0073D1E44B075FA05AC75505EEA",
-   "posted": "2026-11-28",
    "fit": 81,
    "comp": 62,
    "growth": 70,
@@ -508,20 +564,6 @@
    "why": "Adzuna (India)"
   },
   {
-   "id": "AZ_5990357793",
-   "src": "Adzuna",
-   "title": "Legal Content Development Editor",
-   "co": "LexisNexis Legal & Professional®",
-   "loc": "Gurgaon, Haryana",
-   "url": "https://www.adzuna.in/land/ad/5990357793?se=di8_xO_w8RGhlIE2jOLteA&utm_medium=api&utm_source=3193978c&v=0913E21D58EB80AB4670BF33A82D335C915E0BFD",
-   "posted": "2026-12-05",
-   "fit": 80,
-   "comp": 62,
-   "growth": 70,
-   "prob": 70,
-   "why": "Adzuna (India)"
-  },
-  {
    "id": "AZ_5958337974",
    "src": "Adzuna",
    "title": "Partner Solutions Engineer",
@@ -564,20 +606,6 @@
    "why": "Adzuna (India)"
   },
   {
-   "id": "AZ_5966096135",
-   "src": "Adzuna",
-   "title": "Business Analyst",
-   "co": "Srijan Technologies",
-   "loc": "Mini Sectt., Gurgaon",
-   "url": "https://www.adzuna.in/details/5966096135?utm_medium=api&utm_source=3193978c",
-   "posted": "2026-11-14",
-   "fit": 80,
-   "comp": 62,
-   "growth": 70,
-   "prob": 70,
-   "why": "Adzuna (India)"
-  },
-  {
    "id": "AZ_5986743669",
    "src": "Adzuna",
    "title": "Analyst, Product Operations",
@@ -585,6 +613,20 @@
    "loc": "Dlf Qe, Gurgaon",
    "url": "https://www.adzuna.in/details/5986743669?utm_medium=api&utm_source=3193978c",
    "posted": "2026-12-03",
+   "fit": 80,
+   "comp": 62,
+   "growth": 70,
+   "prob": 70,
+   "why": "Adzuna (India)"
+  },
+  {
+   "id": "AZ_5966096135",
+   "src": "Adzuna",
+   "title": "Business Analyst",
+   "co": "Srijan Technologies",
+   "loc": "Mini Sectt., Gurgaon",
+   "url": "https://www.adzuna.in/details/5966096135?utm_medium=api&utm_source=3193978c",
+   "posted": "2026-11-14",
    "fit": 80,
    "comp": 62,
    "growth": 70,
@@ -641,6 +683,20 @@
    "loc": "Gurgaon, Haryana",
    "url": "https://www.adzuna.in/details/5963424789?utm_medium=api&utm_source=3193978c",
    "posted": "2026-11-12",
+   "fit": 80,
+   "comp": 62,
+   "growth": 70,
+   "prob": 70,
+   "why": "Adzuna (India)"
+  },
+  {
+   "id": "AZ_5972577152",
+   "src": "Adzuna",
+   "title": "Data Project Manager",
+   "co": "Orange Business",
+   "loc": "Dlf Qe, Gurgaon",
+   "url": "https://www.adzuna.in/details/5972577152?utm_medium=api&utm_source=3193978c",
+   "posted": "2026-11-20",
    "fit": 80,
    "comp": 62,
    "growth": 70,
@@ -706,7 +762,7 @@
    "matchScore": 74
   },
   {
-   "id": "JS_42223432",
+   "id": "JS_26331035",
    "src": "Lilly Careers - Eli Lilly",
    "title": "Director - Product Management and MarTech",
    "co": "Lilly",
@@ -720,21 +776,63 @@
    "why": "Lilly Careers - Eli Lilly via JSearch"
   },
   {
-   "id": "JS_2027416",
-   "src": "LinkedIn",
-   "title": "Director of Product Management",
-   "co": "MobiKwik",
-   "loc": "Gurugram, Haryana",
-   "url": "https://in.linkedin.com/jobs/view/director-of-product-management-at-mobikwik-4490257538",
+   "id": "JS_34468141",
+   "src": "GSK Jobs",
+   "title": "Staff, AI Product Manager",
+   "co": "GSK",
+   "loc": "Bengaluru, Karnataka",
+   "url": "https://jobs.gsk.com/in/en/job/452029/Staff-AI-Product-Manager",
    "posted": "",
-   "fit": 76,
+   "fit": 77,
    "comp": 68,
    "growth": 72,
    "prob": 58,
-   "why": "LinkedIn via JSearch"
+   "why": "GSK Jobs via JSearch"
   },
   {
-   "id": "JS_32627512",
+   "id": "JS_19377344",
+   "src": "SAP Careers",
+   "title": "Product Management Expert",
+   "co": "SAP Careers",
+   "loc": "Bengaluru, Karnataka",
+   "url": "https://jobs.sap.com/en/jobs/744000164488479/product-management-expert/",
+   "posted": "",
+   "fit": 77,
+   "comp": 68,
+   "growth": 72,
+   "prob": 58,
+   "why": "SAP Careers via JSearch"
+  },
+  {
+   "id": "JS_64107597",
+   "src": "EBay Careers - EBay Inc.",
+   "title": "Senior Product Manager II",
+   "co": "eBay",
+   "loc": "Bengaluru, Karnataka",
+   "url": "https://jobs.ebayinc.com/us/en/job/R0076068/Senior-Product-Manager-II",
+   "posted": "",
+   "fit": 77,
+   "comp": 68,
+   "growth": 72,
+   "prob": 58,
+   "why": "EBay Careers - EBay Inc. via JSearch"
+  },
+  {
+   "id": "JS_96981012",
+   "src": "Jobs.uber.com",
+   "title": "Lead Product Manager - Earner",
+   "co": "Uber",
+   "loc": "Bengaluru, Karnataka",
+   "url": "https://jobs.uber.com/en/jobs/303810",
+   "posted": "",
+   "fit": 77,
+   "comp": 68,
+   "growth": 72,
+   "prob": 58,
+   "why": "Jobs.uber.com via JSearch"
+  },
+  {
+   "id": "JS_99369005",
    "src": "We Work Remotely",
    "title": "Senior Product Manager, AI Platform & Ecosystem",
    "co": "Wrike",
@@ -748,7 +846,7 @@
    "why": "We Work Remotely via JSearch"
   },
   {
-   "id": "JS_68896053",
+   "id": "JS_9507513",
    "src": "Remote Rocketship",
    "title": "Product Manager – Business Operations, Project Management",
    "co": "TransPerfect",
@@ -762,21 +860,7 @@
    "why": "Remote Rocketship via JSearch"
   },
   {
-   "id": "JS_48082317",
-   "src": "Built In",
-   "title": "Product Managers",
-   "co": "Weekday, Inc.",
-   "loc": null,
-   "url": "https://builtin.com/job/product-managers/12418051",
-   "posted": "",
-   "fit": 76,
-   "comp": 68,
-   "growth": 72,
-   "prob": 58,
-   "why": "Built In via JSearch"
-  },
-  {
-   "id": "JS_23965731",
+   "id": "JS_64132952",
    "src": "OpenTrain AI",
    "title": "Product Manager Expert (English)",
    "co": "OpenTrain AI",
@@ -790,7 +874,21 @@
    "why": "OpenTrain AI via JSearch"
   },
   {
-   "id": "JS_22169329",
+   "id": "JS_12420756",
+   "src": "Built In",
+   "title": "Product Managers",
+   "co": "Weekday, Inc.",
+   "loc": null,
+   "url": "https://builtin.com/job/product-managers/12418051",
+   "posted": "",
+   "fit": 76,
+   "comp": 68,
+   "growth": 72,
+   "prob": 58,
+   "why": "Built In via JSearch"
+  },
+  {
+   "id": "JS_4037452",
    "src": "Glassdoor",
    "title": "Product Manager + UI/UX",
    "co": "CWI studio",
@@ -804,7 +902,7 @@
    "why": "Glassdoor via JSearch"
   },
   {
-   "id": "JS_36181818",
+   "id": "JS_47782879",
    "src": "Indeed",
    "title": "Product Manager, US Estate & Financial Planning (AI)",
    "co": "Benchmark IT Solutions",
@@ -818,7 +916,7 @@
    "why": "Indeed via JSearch"
   },
   {
-   "id": "JS_62203928",
+   "id": "JS_85390504",
    "src": "Remote Jobs | Ionwork",
    "title": "Sr Product Manager",
    "co": "Slack",
@@ -837,7 +935,7 @@
    "title": "Specialist - Product Management",
    "co": "TE Connectivity",
    "loc": "Bangalore, Karnataka",
-   "url": "https://www.adzuna.in/land/ad/5980347169?se=tkikxO_w8RGhyeQxwmvaPQ&utm_medium=api&utm_source=3193978c&v=5BB29733172E4E2BE2A8580CCEBABE404F2CDF24",
+   "url": "https://www.adzuna.in/land/ad/5980347169?se=BCRcqCDx8RGd66TepZIIPg&utm_medium=api&utm_source=3193978c&v=5BB29733172E4E2BE2A8580CCEBABE404F2CDF24",
    "posted": "2026-11-27",
    "fit": 77,
    "comp": 62,
@@ -851,7 +949,7 @@
    "title": "SR MGR PRODUCT MANAGEMENT",
    "co": "TE Connectivity",
    "loc": "Bangalore, Karnataka",
-   "url": "https://www.adzuna.in/land/ad/5984345125?se=tkikxO_w8RGhyeQxwmvaPQ&utm_medium=api&utm_source=3193978c&v=CB3F400FC0753D9D7285F829B563951C32F34EAD",
+   "url": "https://www.adzuna.in/land/ad/5984345125?se=BCRcqCDx8RGd66TepZIIPg&utm_medium=api&utm_source=3193978c&v=CB3F400FC0753D9D7285F829B563951C32F34EAD",
    "posted": "2026-12-01",
    "fit": 77,
    "comp": 62,
@@ -865,7 +963,7 @@
    "title": "Manager Product Pricing",
    "co": "TE Connectivity",
    "loc": "Bangalore, Karnataka",
-   "url": "https://www.adzuna.in/land/ad/5990357769?se=tkikxO_w8RGhyeQxwmvaPQ&utm_medium=api&utm_source=3193978c&v=2C91C2FCAD0DF8C1D1DE4649F684CB531AC07AC8",
+   "url": "https://www.adzuna.in/land/ad/5990357769?se=BCRcqCDx8RGd66TepZIIPg&utm_medium=api&utm_source=3193978c&v=2C91C2FCAD0DF8C1D1DE4649F684CB531AC07AC8",
    "posted": "2026-12-05",
    "fit": 77,
    "comp": 62,
@@ -890,7 +988,21 @@
    "matchScore": 94
   },
   {
-   "id": "JS_58474134",
+   "id": "JS_52787845",
+   "src": "UnitedHealth Group Jobs",
+   "title": "Senior Digital Product Manager",
+   "co": "OOG Cap Augmentation-Other",
+   "loc": null,
+   "url": "https://careers.unitedhealthgroup.com/job/gurgaon/senior-digital-product-manager/34088/102280015120",
+   "posted": "",
+   "fit": 72,
+   "comp": 68,
+   "growth": 72,
+   "prob": 58,
+   "why": "UnitedHealth Group Jobs via JSearch"
+  },
+  {
+   "id": "JS_59954689",
    "src": "Jobgether",
    "title": "Senior Product Manager, ML (Argus) - CN",
    "co": "RZR Global Inc.",
@@ -904,7 +1016,7 @@
    "why": "Jobgether via JSearch"
   },
   {
-   "id": "JS_84994875",
+   "id": "JS_99622030",
    "src": "Jobgether",
    "title": "Senior Product Manager (R14206)",
    "co": "Oportun",
@@ -1128,6 +1240,34 @@
    "why": "Adzuna (India)"
   },
   {
+   "id": "AZ_5991335711",
+   "src": "Adzuna",
+   "title": "Product Manager",
+   "co": "Bottomline",
+   "loc": "India",
+   "url": "https://www.adzuna.in/details/5991335711?utm_medium=api&utm_source=3193978c",
+   "posted": "2026-12-05",
+   "fit": 76,
+   "comp": 62,
+   "growth": 70,
+   "prob": 58,
+   "why": "Adzuna (India)"
+  },
+  {
+   "id": "JS_63881062",
+   "src": "LinkedIn",
+   "title": "Associate Project Manager – Product – India",
+   "co": "Lyzr AI",
+   "loc": "Bengaluru, Karnataka",
+   "url": "https://in.linkedin.com/jobs/view/associate-project-manager-%E2%80%93-product-%E2%80%93-india-at-lyzr-ai-4497610511",
+   "posted": "",
+   "fit": 69,
+   "comp": 68,
+   "growth": 72,
+   "prob": 58,
+   "why": "LinkedIn via JSearch"
+  },
+  {
    "id": "AZ_5986472621",
    "src": "Adzuna",
    "title": "Sr. Engneer - Java Architect (Gurgaon)",
@@ -1175,7 +1315,7 @@
    "title": "Senior Product Manager",
    "co": "Morningstar",
    "loc": "Mumbai, Maharashtra",
-   "url": "https://www.adzuna.in/land/ad/5985737511?se=rJcdxe_w8RGd66TepZIIPg&utm_medium=api&utm_source=3193978c&v=A1EB73BF6CBD1AF3CD4CB86B683102BD71353FBE",
+   "url": "https://www.adzuna.in/land/ad/5985737511?se=AqbHqCDx8RGd66TepZIIPg&utm_medium=api&utm_source=3193978c&v=A1EB73BF6CBD1AF3CD4CB86B683102BD71353FBE",
    "posted": "2026-12-02",
    "fit": 72,
    "comp": 62,
