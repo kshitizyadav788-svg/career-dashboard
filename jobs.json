@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:36:42+00:00",
+ "updated": "2026-12-18T22:36:54+00:00",
  "source": "live",
  "count": 98,
  "jobs": [
@@ -74,7 +74,7 @@
    "why": "Well-funded SaaS rewards/engagement platform, strong comp (₹18-30L) and in-band; would need to relocate to Bangalore."
   },
   {
-   "id": "JS_55399989",
+   "id": "JS_88125296",
    "src": "LinkedIn",
    "title": "Product Manager (Growth and Commons)",
    "co": "MakeMyTrip",
@@ -102,7 +102,7 @@
    "why": "Healthtech consumer product with funnel analytics + agentic AI — strong overlap with your growth/AI skill set; relocate to Bangalore."
   },
   {
-   "id": "JS_9644156",
+   "id": "JS_76757344",
    "src": "LinkedIn",
    "title": "Product Manager-GCC",
    "co": "UNLOCK BUSINESS CONSULTING",
@@ -116,7 +116,7 @@
    "why": "LinkedIn via JSearch"
   },
   {
-   "id": "JS_17856312",
+   "id": "JS_33846231",
    "src": "LinkedIn",
    "title": "Technical Product Manager, SaaS (0 to 1)",
    "co": "Expertrons Delhi",
@@ -130,7 +130,7 @@
    "why": "LinkedIn via JSearch"
   },
   {
-   "id": "JS_16167841",
+   "id": "JS_54201131",
    "src": "BCG Careers - Boston Consulting Group",
    "title": "Global Product Manager",
    "co": "Boston Consulting Group",
@@ -144,12 +144,12 @@
    "why": "BCG Careers - Boston Consulting Group via JSearch"
   },
   {
-   "id": "JS_80027910",
+   "id": "JS_74137999",
    "src": "LinkedIn",
-   "title": "AI Product Manager(Security products)",
-   "co": "airtel",
+   "title": "Product Manager I",
+   "co": "Cvent",
    "loc": "Gurugram, Haryana",
-   "url": "https://in.linkedin.com/jobs/view/ai-product-manager-security-products-at-airtel-4493400264",
+   "url": "https://in.linkedin.com/jobs/view/product-manager-i-at-cvent-4494799586",
    "posted": "2026-11-25",
    "fit": 84,
    "comp": 68,
@@ -158,7 +158,35 @@
    "why": "LinkedIn via JSearch"
   },
   {
-   "id": "JS_4217010",
+   "id": "JS_41970302",
+   "src": "LinkedIn",
+   "title": "AI Product Manager(Security products)",
+   "co": "airtel",
+   "loc": "Gurugram, Haryana",
+   "url": "https://in.linkedin.com/jobs/view/ai-product-manager-security-products-at-airtel-4493400264",
+   "posted": "2026-11-24",
+   "fit": 84,
+   "comp": 68,
+   "growth": 72,
+   "prob": 70,
+   "why": "LinkedIn via JSearch"
+  },
+  {
+   "id": "JS_18717483",
+   "src": "BeBee",
+   "title": "Product Manager Jobs in Gurugram | 3–6 Years Experience | ₹12–18 LPA | Startup, Hyperlocal, Marketplace, E-commerce & Home Services | Orbit",
+   "co": "Orbit Global hr Consultants",
+   "loc": "Gurugram, Haryana",
+   "url": "https://bebee.com/in/jobs/product-manager-jobs-in-gurugram-36-years-experience-1218-lpa-startup-hyperlocal-marketplace-e-comme--ss-in-1bszs6u",
+   "posted": "2026-12-17",
+   "fit": 84,
+   "comp": 68,
+   "growth": 72,
+   "prob": 70,
+   "why": "BeBee via JSearch"
+  },
+  {
+   "id": "JS_33820038",
    "src": "LinkedIn",
    "title": "BI Chargebacks and Policy Product Manager, Reporting",
    "co": "PFI Innovation Centre India",
@@ -186,21 +214,7 @@
    "why": "3-5 Yrs, ₹12-18 LPA · Gurugram · EdTech — in-band and your domain; freshest listing."
   },
   {
-   "id": "JS_71173193",
-   "src": "Orange Jobs",
-   "title": "Lead Product Owner / Product Manager",
-   "co": "Orange Business",
-   "loc": "Gurugram, Haryana",
-   "url": "https://orange.jobs/gb/en/job/ICM-589447/Lead-Product-Owner-Product-Manager",
-   "posted": "2026-12-17",
-   "fit": 80,
-   "comp": 68,
-   "growth": 72,
-   "prob": 70,
-   "why": "Orange Jobs via JSearch"
-  },
-  {
-   "id": "JS_79212830",
+   "id": "JS_60586529",
    "src": "Expedia Group | Careers",
    "title": "Senior Product manager-Payments",
    "co": "Expedia Group",
@@ -214,7 +228,7 @@
    "why": "Expedia Group | Careers via JSearch"
   },
   {
-   "id": "JS_96760583",
+   "id": "JS_74441570",
    "src": "LinkedIn",
    "title": "Technical Product Manager, AI/ML Products",
    "co": "Magna International",
@@ -228,7 +242,7 @@
    "why": "LinkedIn via JSearch"
   },
   {
-   "id": "JS_17173323",
+   "id": "JS_62843746",
    "src": "LinkedIn",
    "title": "Product Manager – AI/ML Products & Data Analytics",
    "co": "Prismforce",
@@ -242,35 +256,21 @@
    "why": "LinkedIn via JSearch"
   },
   {
-   "id": "JS_9684803",
-   "src": "Cisco Careers",
-   "title": "Engineering Product Manager",
-   "co": "Cisco",
+   "id": "JS_30317742",
+   "src": "JobLeads",
+   "title": "Senior Product Manager (Growth)",
+   "co": "McAfee",
    "loc": "Bengaluru, Karnataka",
-   "url": "https://careers.cisco.com/global/en/job/CISCISGLOBAL2027712EXTERNALENGLOBAL/Engineering-Product-Manager",
-   "posted": "2026-12-12",
-   "fit": 81,
+   "url": "https://www.jobleads.com/in/job/senior-product-manager-growth--bengaluru--e8b9e3f3bb3392390d5b4821da79e1b44",
+   "posted": "2026-12-13",
+   "fit": 80,
    "comp": 68,
    "growth": 72,
    "prob": 70,
-   "why": "Cisco Careers via JSearch"
+   "why": "JobLeads via JSearch"
   },
   {
-   "id": "JS_29570534",
-   "src": "Jobs.uber.com",
-   "title": "Sr Product Manager - Merchant",
-   "co": "Uber",
-   "loc": "Bengaluru, Karnataka",
-   "url": "https://jobs.uber.com/en/jobs/304671",
-   "posted": "2026-11-25",
-   "fit": 81,
-   "comp": 68,
-   "growth": 72,
-   "prob": 70,
-   "why": "Jobs.uber.com via JSearch"
-  },
-  {
-   "id": "JS_49037234",
+   "id": "JS_92776020",
    "src": "We Work Remotely",
    "title": "Forward Deployed Product Manager, Consumer & Retail",
    "co": "Glean",
@@ -312,8 +312,8 @@
    "why": "Adzuna (India)"
   },
   {
-   "id": "JS_2183604",
-   "src": "Workable Jobs",
+   "id": "JS_58144626",
+   "src": "Jobs By Workable",
    "title": "Product Managers",
    "co": "Weekday AI",
    "loc": "Remote",
@@ -323,10 +323,24 @@
    "comp": 68,
    "growth": 72,
    "prob": 70,
-   "why": "Workable Jobs via JSearch · remote"
+   "why": "Jobs By Workable via JSearch · remote"
   },
   {
-   "id": "JS_68018260",
+   "id": "JS_35378478",
+   "src": "Built In",
+   "title": "Product Manager -  Administration & Governance",
+   "co": "Supabase",
+   "loc": "Remote",
+   "url": "https://builtin.com/job/product-manager-administration-governance/12470258",
+   "posted": "2026-11-24",
+   "fit": 78,
+   "comp": 68,
+   "growth": 72,
+   "prob": 70,
+   "why": "Built In via JSearch · remote"
+  },
+  {
+   "id": "JS_53179714",
    "src": "Glassdoor",
    "title": "Product Manager + UI/UX",
    "co": "CWI studio",
@@ -340,7 +354,7 @@
    "why": "Glassdoor via JSearch · remote"
   },
   {
-   "id": "JS_83947087",
+   "id": "JS_42291824",
    "src": "Built In",
    "title": "Product Manager I",
    "co": "AlphaSense",
@@ -352,20 +366,6 @@
    "growth": 72,
    "prob": 70,
    "why": "Built In via JSearch · remote"
-  },
-  {
-   "id": "JS_68286176",
-   "src": "Instahyre",
-   "title": "Regulatory Affairs Technical Product Manager",
-   "co": "Cencora",
-   "loc": "Remote",
-   "url": "https://www.instahyre.com/job-536582-regulatory-affairs-technical-product-manager-at-cencora-work-from-home/",
-   "posted": "2026-12-04",
-   "fit": 78,
-   "comp": 68,
-   "growth": 72,
-   "prob": 70,
-   "why": "Instahyre via JSearch · remote"
   },
   {
    "id": "AZ_6008587965",
@@ -804,7 +804,7 @@
    "matchScore": 74
   },
   {
-   "id": "JS_90389051",
+   "id": "JS_28505698",
    "src": "Expedia Group | Careers",
    "title": "Director, Product Management",
    "co": "Expedia Group",
@@ -818,21 +818,21 @@
    "why": "Expedia Group | Careers via JSearch"
   },
   {
-   "id": "JS_69913917",
+   "id": "JS_99595764",
    "src": "LinkedIn",
-   "title": "Lead, Product Management (Human Capital Products)",
-   "co": "D. E. Shaw India Private Limited",
-   "loc": "Gurugram, Haryana",
-   "url": "https://in.linkedin.com/jobs/view/lead-product-management-human-capital-products-at-d-e-shaw-india-private-limited-4433840462",
-   "posted": "2026-12-04",
-   "fit": 76,
+   "title": "Silicon Product Engineering Manager, Google Cloud",
+   "co": "Google",
+   "loc": "Bengaluru, Karnataka",
+   "url": "https://in.linkedin.com/jobs/view/silicon-product-engineering-manager-google-cloud-at-google-4495989487",
+   "posted": "2026-11-30",
+   "fit": 77,
    "comp": 68,
    "growth": 72,
    "prob": 58,
    "why": "LinkedIn via JSearch"
   },
   {
-   "id": "JS_93964807",
+   "id": "JS_58956678",
    "src": "LinkedIn",
    "title": "Product Management Specialist - Core Infra & Services Development",
    "co": "Tata Communications",
@@ -846,7 +846,21 @@
    "why": "LinkedIn via JSearch"
   },
   {
-   "id": "JS_90149417",
+   "id": "JS_62218540",
+   "src": "SAP Careers",
+   "title": "Product Management Expert",
+   "co": "SAP Careers",
+   "loc": "Bengaluru, Karnataka",
+   "url": "https://jobs.sap.com/en/jobs/744000167597989/product-management-expert/",
+   "posted": "2026-12-16",
+   "fit": 77,
+   "comp": 68,
+   "growth": 72,
+   "prob": 58,
+   "why": "SAP Careers via JSearch"
+  },
+  {
+   "id": "JS_50981699",
    "src": "Toast Careers",
    "title": "Senior Product Manager, New Ventures",
    "co": "Toast",
@@ -860,7 +874,7 @@
    "why": "Toast Careers via JSearch"
   },
   {
-   "id": "JS_21094547",
+   "id": "JS_58534875",
    "src": "GSK Jobs",
    "title": "Senior Product Manager - Quality Systems",
    "co": "GSK",
@@ -874,7 +888,7 @@
    "why": "GSK Jobs via JSearch"
   },
   {
-   "id": "JS_89743084",
+   "id": "JS_17824812",
    "src": "Startup Jobs",
    "title": "Principal Product Manager, Data & Platform (India)",
    "co": "Q4 Inc",
@@ -888,13 +902,13 @@
    "why": "Startup Jobs via JSearch · remote"
   },
   {
-   "id": "JS_12460995",
+   "id": "JS_50074471",
    "src": "LinkedIn",
    "title": "Principal Manager, Product Management (Comply Tech)",
    "co": "D. E. Shaw India Private Limited",
    "loc": "Bengaluru, Karnataka",
    "url": "https://in.linkedin.com/jobs/view/principal-manager-product-management-comply-tech-at-d-e-shaw-india-private-limited-4477437221",
-   "posted": "2026-12-13",
+   "posted": "2026-12-12",
    "fit": 73,
    "comp": 68,
    "growth": 72,
@@ -902,7 +916,7 @@
    "why": "LinkedIn via JSearch"
   },
   {
-   "id": "JS_98304058",
+   "id": "JS_2362668",
    "src": "Disney Careers",
    "title": "Principal Group Product Mgr",
    "co": "Disney (India) Private Limited",
@@ -916,21 +930,7 @@
    "why": "Disney Careers via JSearch"
   },
   {
-   "id": "JS_68609403",
-   "src": "Target Corporation",
-   "title": "Director Product Management",
-   "co": "Target India",
-   "loc": "Bengaluru, Karnataka",
-   "url": "https://corporate.target.com/jobs/w33/66/director-product-management",
-   "posted": "2026-12-13",
-   "fit": 73,
-   "comp": 68,
-   "growth": 72,
-   "prob": 58,
-   "why": "Target Corporation via JSearch"
-  },
-  {
-   "id": "JS_96933245",
+   "id": "JS_95090605",
    "src": "We Work Remotely",
    "title": "Sr. Product Manager, Ads Quality Delivery",
    "co": "Pinterest",
@@ -944,7 +944,7 @@
    "why": "We Work Remotely via JSearch · remote"
   },
   {
-   "id": "JS_87901139",
+   "id": "JS_92737251",
    "src": "JobLeads",
    "title": "Principal Product Manager - Hiring Manager Experience (India)",
    "co": "Karat",
@@ -958,7 +958,7 @@
    "why": "JobLeads via JSearch · remote"
   },
   {
-   "id": "JS_24436791",
+   "id": "JS_3218511",
    "src": "ApplyCove",
    "title": "Senior Product Manager, Intelligence & AI - Auto Integrate",
    "co": "Auto Integrate",
