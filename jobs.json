@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T17:45:08+00:00",
+ "updated": "2026-12-27T21:51:11+00:00",
  "source": "live",
  "count": 66,
  "jobs": [
@@ -298,20 +298,6 @@
    "why": "Adzuna (India)"
   },
   {
-   "id": "AZ_6010058500",
-   "src": "Adzuna",
-   "title": "SCM Sourcing /Contract /Category Planning",
-   "co": "VDart Software Services Pvt. Ltd.",
-   "loc": "Mini Sectt., Gurgaon",
-   "url": "https://www.adzuna.in/details/6010058500?utm_medium=api&utm_source=3193978c",
-   "posted": "2026-12-19",
-   "fit": 80,
-   "comp": 62,
-   "growth": 70,
-   "prob": 70,
-   "why": "Adzuna (India)"
-  },
-  {
    "id": "AZ_6008719004",
    "src": "Adzuna",
    "title": "Revenue Cloud Developer ID102545",
@@ -417,6 +403,20 @@
    "loc": "Mini Sectt., Gurgaon",
    "url": "https://www.adzuna.in/details/6017408777?utm_medium=api&utm_source=3193978c",
    "posted": "2026-12-23",
+   "fit": 80,
+   "comp": 62,
+   "growth": 70,
+   "prob": 70,
+   "why": "Adzuna (India)"
+  },
+  {
+   "id": "AZ_6017338170",
+   "src": "Adzuna",
+   "title": "Software Development Engineer III",
+   "co": "Expedia",
+   "loc": "Gurgaon, Haryana",
+   "url": "https://www.adzuna.in/details/6017338170?utm_medium=api&utm_source=3193978c",
+   "posted": "2026-12-22",
    "fit": 80,
    "comp": 62,
    "growth": 70,
