@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T08:57:11+00:00",
+ "updated": "2026-12-30T16:51:10+00:00",
  "source": "live",
  "count": 66,
  "jobs": [
@@ -368,20 +368,6 @@
    "why": "Adzuna (India)"
   },
   {
-   "id": "AZ_6009137914",
-   "src": "Adzuna",
-   "title": "Project Manager - Medical Devices",
-   "co": "Infosys Limited",
-   "loc": "Gurgaon, Haryana",
-   "url": "https://www.adzuna.in/details/6009137914?utm_medium=api&utm_source=3193978c",
-   "posted": "2026-12-18",
-   "fit": 80,
-   "comp": 62,
-   "growth": 70,
-   "prob": 70,
-   "why": "Adzuna (India)"
-  },
-  {
    "id": "AZ_5986743669",
    "src": "Adzuna",
    "title": "Analyst, Product Operations",
@@ -389,6 +375,20 @@
    "loc": "Dlf Qe, Gurgaon",
    "url": "https://www.adzuna.in/details/5986743669?utm_medium=api&utm_source=3193978c",
    "posted": "2026-12-03",
+   "fit": 80,
+   "comp": 62,
+   "growth": 70,
+   "prob": 70,
+   "why": "Adzuna (India)"
+  },
+  {
+   "id": "AZ_6009137914",
+   "src": "Adzuna",
+   "title": "Project Manager - Medical Devices",
+   "co": "Infosys Limited",
+   "loc": "Gurgaon, Haryana",
+   "url": "https://www.adzuna.in/details/6009137914?utm_medium=api&utm_source=3193978c",
+   "posted": "2026-12-18",
    "fit": 80,
    "comp": 62,
    "growth": 70,
