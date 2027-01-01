@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31T19:28:11+00:00",
+ "updated": "2027-01-01T01:10:14+00:00",
  "source": "live",
- "count": 67,
+ "count": 66,
  "jobs": [
   {
    "id": "AZ_6008587965",
@@ -25,20 +25,6 @@
    "loc": "Bangalore, Karnataka",
    "url": "https://www.adzuna.in/details/6009134341?utm_medium=api&utm_source=3193978c",
    "posted": "2026-12-18",
-   "fit": 81,
-   "comp": 90,
-   "growth": 70,
-   "prob": 70,
-   "why": "Adzuna (India)"
-  },
-  {
-   "id": "AZ_5984679707",
-   "src": "Adzuna",
-   "title": "Product Manager",
-   "co": "Cheerio AI",
-   "loc": "Bangalore, Karnataka",
-   "url": "https://www.adzuna.in/details/5984679707?utm_medium=api&utm_source=3193978c",
-   "posted": "2026-12-01",
    "fit": 81,
    "comp": 90,
    "growth": 70,
@@ -424,20 +410,6 @@
    "why": "Adzuna (India)"
   },
   {
-   "id": "AZ_6007257852",
-   "src": "Adzuna",
-   "title": "Analyst, Product Operations, Central",
-   "co": "NPS Prism",
-   "loc": "Dlf Qe, Gurgaon",
-   "url": "https://www.adzuna.in/details/6007257852?utm_medium=api&utm_source=3193978c",
-   "posted": "2026-12-17",
-   "fit": 80,
-   "comp": 62,
-   "growth": 70,
-   "prob": 70,
-   "why": "Adzuna (India)"
-  },
-  {
    "id": "AZ_6025234112",
    "src": "Adzuna",
    "title": "Strategic Account Executive",
@@ -452,13 +424,13 @@
    "why": "Adzuna (India)"
   },
   {
-   "id": "AZ_6017408777",
+   "id": "AZ_6007257852",
    "src": "Adzuna",
-   "title": "Performance Marketing",
-   "co": "Acme Services Private Limited",
-   "loc": "Mini Sectt., Gurgaon",
-   "url": "https://www.adzuna.in/details/6017408777?utm_medium=api&utm_source=3193978c",
-   "posted": "2026-12-23",
+   "title": "Analyst, Product Operations, Central",
+   "co": "NPS Prism",
+   "loc": "Dlf Qe, Gurgaon",
+   "url": "https://www.adzuna.in/details/6007257852?utm_medium=api&utm_source=3193978c",
+   "posted": "2026-12-17",
    "fit": 80,
    "comp": 62,
    "growth": 70,
@@ -489,20 +461,6 @@
    "posted": "2026-12-08",
    "fit": 81,
    "comp": 56,
-   "growth": 70,
-   "prob": 70,
-   "why": "Adzuna (India)"
-  },
-  {
-   "id": "AZ_5984403550",
-   "src": "Adzuna",
-   "title": "Product Manager",
-   "co": "Clann Staffing",
-   "loc": "Noida, Ghaziabad",
-   "url": "https://www.adzuna.in/details/5984403550?utm_medium=api&utm_source=3193978c",
-   "posted": "2026-12-01",
-   "fit": 78,
-   "comp": 65,
    "growth": 70,
    "prob": 70,
    "why": "Adzuna (India)"
@@ -708,6 +666,20 @@
    "why": "Adzuna (India)"
   },
   {
+   "id": "AZ_5994802497",
+   "src": "Adzuna",
+   "title": "Senior Analyst",
+   "co": "BSR & Co",
+   "loc": "Gurgaon, Haryana",
+   "url": "https://www.adzuna.in/details/5994802497?utm_medium=api&utm_source=3193978c",
+   "posted": "2026-12-08",
+   "fit": 76,
+   "comp": 62,
+   "growth": 70,
+   "prob": 58,
+   "why": "Adzuna (India)"
+  },
+  {
    "id": "AZ_5991249628",
    "src": "Adzuna",
    "title": "Product Manager",
@@ -736,13 +708,13 @@
    "why": "Adzuna (India)"
   },
   {
-   "id": "AZ_5994924160",
+   "id": "AZ_6026019026",
    "src": "Adzuna",
    "title": "Product Manager",
    "co": "NielsenIQ",
    "loc": "Pune, Maharashtra",
-   "url": "https://www.adzuna.in/details/5994924160?utm_medium=api&utm_source=3193978c",
-   "posted": "2026-12-09",
+   "url": "https://www.adzuna.in/details/6026019026?utm_medium=api&utm_source=3193978c",
+   "posted": "2026-12-31",
    "fit": 76,
    "comp": 62,
    "growth": 70,
@@ -925,6 +897,20 @@
    "loc": "Bangalore, Karnataka",
    "url": "https://www.adzuna.in/details/6021969809?utm_medium=api&utm_source=3193978c",
    "posted": "2026-12-26",
+   "fit": 73,
+   "comp": 62,
+   "growth": 70,
+   "prob": 58,
+   "why": "Adzuna (India)"
+  },
+  {
+   "id": "AZ_5986177021",
+   "src": "Adzuna",
+   "title": "Associate Product Manager",
+   "co": "Kapture CX",
+   "loc": "Bangalore, Karnataka",
+   "url": "https://www.adzuna.in/details/5986177021?utm_medium=api&utm_source=3193978c",
+   "posted": "2026-12-02",
    "fit": 73,
    "comp": 62,
    "growth": 70,
